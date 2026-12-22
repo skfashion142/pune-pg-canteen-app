@@ -1,8 +1,8 @@
 node_modules/
-android/.gradle/
-android/app/build/
-android/build/
-android/local.properties
-*.jks
+data.json
+.env
 *.keystore
-.DS_Store
+*.jks
+build/
+.gradle/
+local.properties
