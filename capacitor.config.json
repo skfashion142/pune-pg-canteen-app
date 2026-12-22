@@ -3,7 +3,7 @@
   "appName": "Pune PG Canteen",
   "webDir": "www",
   "server": {
-    "url": "https://YOUR-LIVE-SITE-URL",
+    "url": "https://pune-pg-canteen.onrender.com",
     "cleartext": false,
     "androidScheme": "https"
   },
